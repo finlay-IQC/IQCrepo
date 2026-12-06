@@ -396,6 +396,12 @@ strong { color: var(--ink); font-weight: 700; }
 }
 
 /* minimal-page subheadline */
+.device-note {
+  max-width: 620px; margin: 18px auto 0; padding: 14px 18px;
+  background: var(--accent-tint); border: 1px solid var(--accent);
+  border-radius: var(--radius-sm); color: var(--ink); font-size: 1.02rem;
+}
+.device-note strong { display: block; color: var(--accent-dark); margin-bottom: 4px; }
 .mini-sub { max-width: 620px; margin: 16px auto 0; font-size: 1.12rem; color: var(--ink-soft); }
 .mini-sub .hl { color: var(--accent-dark); font-weight: 700; }
 .mini-sub--accent { color: var(--accent-dark); font-weight: 600; }
